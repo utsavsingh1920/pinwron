@@ -112,12 +112,10 @@ flutter doctor
 flutter clean
 flutter pub get
 dart run flutter_launcher_icons
-flutter analyze
-flutter test
 flutter run
 ```
 
-### Build a Release APK
+## Build a Release APK
 
 ```bash
 flutter build apk --release
@@ -166,24 +164,19 @@ Firebase configuration files and credentials are intentionally not committed. Co
 
 ## GitHub Upload
 
-Create a GitHub repository named `pinwron`, then run these commands from the project root:
+This repository is already created. For future updates, run these commands from the project root:
 
 ```bash
-git init
 git add .
-git commit -m "Initial portfolio release: PINWRON Flutter app"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/pinwron.git
-git push -u origin main
+git commit -m "Update PINWRON"
+git push origin main
 ```
-
-Replace `YOUR_USERNAME` with your GitHub username.
 
 Before pushing, check that `.gitignore` excludes local configuration, build output, signing files, and credentials. Do not push `local.properties`, build output, signing keys, Firebase service-account files, or API secrets.
 
 ## Verification Notes
 
-Before publishing, run:
+Before publishing a release, run these checks locally when you are ready:
 
 ```bash
 flutter pub get
